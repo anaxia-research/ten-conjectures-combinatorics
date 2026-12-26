@@ -2,7 +2,7 @@
 
 Programs, certificates, output logs and formal proofs for the article
 
-> D. Bhattacharjee, *Proof of Ten Conjectures in Algebraic and Extremal Combinatorics* (2026).
+> D. Bhattacharjee, *Proof of Ten Conjectures in Algebraic and Extremal Combinatorics*, alphaXiv (2026). DOI: [10.83249/hqgw-aa71](https://doi.org/10.83249/hqgw-aa71)
 
 The same files are published with the article as `Supplementary_Files.zip`. Each folder holds one problem and is named by the sections of the article that treat it. A file cited as "Supplementary File S*k*" in those sections is the file whose name begins with S*k* in that folder. Inside the programs and logs, results may still carry the numbering of the first write-up of each problem. Each folder's README gives where every check sits in the article.
 
