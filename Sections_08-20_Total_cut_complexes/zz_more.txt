@@ -1,0 +1,8 @@
+n=6 m=6 pi=012345: vars 3120 dimN 3120  Z=494
+n=6 m=7 pi=0123456: vars 7770 dimN 7770  Z=1279
+n=7 m=5 pi=01234: vars 4100 dimN 4090  Z=518
+n=7 m=6 pi=012345: vars 15630 dimN 15615  Z=2086
+n=7 m=7 pi=0123456: vars 46662 dimN 46641  Z=6456
+n=8 m=4 pi=0123: vars 2184 dimN 2184  Z=225
+n=12 m=3 pi=012: vars 2046 dimN 2046  Z=121
+n=5 m=7 pi=0123456: vars 1302 dimN 1281  Z=260

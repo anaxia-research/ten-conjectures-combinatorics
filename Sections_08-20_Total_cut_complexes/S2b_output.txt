@@ -1,0 +1,1 @@
+cylinder and grid k=3 counts, 4<=n<=9, 2<=m<=6: all agree

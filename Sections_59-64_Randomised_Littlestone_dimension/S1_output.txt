@@ -1,0 +1,3 @@
+(a) game value equals greedy value for all 215307 multisets of total measure <= 40
+(b) key inequality: 2001000000 checks for p <= 2000, violations: 0
+R(m+1) for m = 0..10: ['0', '1/2', '1', '11/8', '27/16', '63/32', '139/64', '303/128', '647/256', '1375/512', '2895/1024']

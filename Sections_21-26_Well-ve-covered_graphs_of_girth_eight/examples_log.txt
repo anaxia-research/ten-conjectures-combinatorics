@@ -1,0 +1,15 @@
+C_3: independent minimal ve-dominating set sizes {1: 3} well-ve-covered
+C_4: independent minimal ve-dominating set sizes {1: 4} well-ve-covered
+C_5: independent minimal ve-dominating set sizes {2: 5} well-ve-covered
+C_6: independent minimal ve-dominating set sizes {2: 9} well-ve-covered
+C_7: independent minimal ve-dominating set sizes {2: 7} well-ve-covered
+C_8: independent minimal ve-dominating set sizes {2: 4, 3: 8} 
+C_9: independent minimal ve-dominating set sizes {3: 21} well-ve-covered
+C_10: independent minimal ve-dominating set sizes {3: 20, 4: 5} 
+C_11: independent minimal ve-dominating set sizes {3: 11, 4: 22} 
+C_12: independent minimal ve-dominating set sizes {3: 4, 4: 45} 
+C_13: independent minimal ve-dominating set sizes {4: 52, 5: 13} 
+C_14: independent minimal ve-dominating set sizes {4: 35, 5: 56} 
+C_15: independent minimal ve-dominating set sizes {4: 15, 5: 108, 6: 5} 
+H independent: {4: 73}
+H all minimal ve-dominating sets: {4: 109}

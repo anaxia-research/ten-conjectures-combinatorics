@@ -1,0 +1,8 @@
+C_4 | b_k: 1 , 4 , 4/3 | maxroot A 1.9060 | maxroot M 1.8478 | min lam 1.4142 | max lam 2.0000 | orient 14 | 2sqrt 2.0000
+C_6 | b_k: 1 , 6 , 9 , 34/15 | maxroot A 1.9429 | maxroot M 1.9319 | min lam 1.7321 | max lam 2.0000 | orient 62 | 2sqrt 2.0000
+K_4 | b_k: 1 , 6 , 1 | maxroot A 2.4142 | maxroot M 2.3344 | min lam 2.4142 | max lam 2.4142 | orient 24 | 2sqrt 2.8284
+K_{2,3} | b_k: 1 , 6 , 4 | maxroot A 2.2882 | maxroot M 2.1753 | min lam 2.0000 | max lam 2.4495 | orient 46 | 2sqrt 2.8284
+W_5 | b_k: 1 , 8 , 20/3 | maxroot A 2.6561 | maxroot M 2.5396 | min lam 2.4495 | max lam 2.8284 | orient 78 | 2sqrt 3.4641
+K_{3,3} | b_k: 1 , 9 , 12 , 8/5 | maxroot A 2.7221 | maxroot M 2.5080 | min lam 2.0000 | max lam 3.0000 | orient 230 | 2sqrt 2.8284
+Q_3 | b_k: 1 , 12 , 38 , 484/15 , 171/35 | maxroot A 2.7368 | maxroot M 2.5779 | min lam 1.7321 | max lam 3.0000 | orient 1862 | 2sqrt 2.8284
+K_{4,4} | b_k: 1 , 16 , 48 , 128/5 , 64/35 | maxroot A 3.5002 | maxroot M 3.0651 | min lam 2.6131 | max lam 4.0000 | orient 6902 | 2sqrt 3.4641
