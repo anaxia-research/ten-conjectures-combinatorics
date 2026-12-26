@@ -1,0 +1,81 @@
+== Theorem 1.1: trees of cliques (random trees) ==
+OK    tree [(1, 0), (2, 1), (3, 2)] m=3 k=1  critical {-1: 1}, predicted 1 x S^-1
+OK    tree [(1, 0), (2, 0), (3, 2), (4, 0), (5, 0), (6, 2)] m=3 k=4  critical {5: 160}, predicted 160 x S^5
+OK    tree [(1, 0), (2, 1), (3, 0)] m=3 k=1  critical {-1: 1}, predicted 1 x S^-1
+OK    tree [(1, 0), (2, 1), (3, 2), (4, 0), (5, 2), (6, 0)] m=3 k=3  critical {3: 60}, predicted 60 x S^3
+OK    tree [(1, 0), (2, 1), (3, 0), (4, 2), (5, 2)] m=3 k=4  critical {5: 80}, predicted 80 x S^5
+OK    tree [(1, 0), (2, 1), (3, 0), (4, 3), (5, 4), (6, 4)] m=3 k=1  critical {-1: 1}, predicted 1 x S^-1
+OK    tree [(1, 0), (2, 1), (3, 2), (4, 0), (5, 4), (6, 1)] m=3 k=3  critical {3: 60}, predicted 60 x S^3
+OK    tree [(1, 0), (2, 1), (3, 0), (4, 3)] m=2 k=1  critical {-1: 1}, predicted 1 x S^-1
+OK    tree [(1, 0), (2, 1), (3, 2), (4, 3)] m=2 k=4  critical {5: 4}, predicted 4 x S^5
+OK    tree [(1, 0), (2, 1), (3, 0), (4, 2), (5, 2)] m=4 k=4  critical {5: 270}, predicted 270 x S^5
+OK    tree [(1, 0), (2, 1), (3, 1)] m=2 k=2  critical {1: 3}, predicted 3 x S^1
+OK    tree [(1, 0), (2, 1), (3, 1), (4, 0)] m=3 k=4  critical {5: 32}, predicted 32 x S^5
+OK    tree [(1, 0), (2, 1), (3, 2), (4, 2), (5, 3)] m=3 k=4  critical {5: 80}, predicted 80 x S^5
+OK    tree [(1, 0), (2, 1), (3, 1), (4, 2)] m=3 k=4  critical {5: 32}, predicted 32 x S^5
+OK    tree [(1, 0), (2, 1), (3, 0)] m=2 k=4  critical {5: 1}, predicted 1 x S^5
+OK    tree [(1, 0), (2, 0), (3, 0)] m=2 k=4  critical {5: 1}, predicted 1 x S^5
+OK    tree [(1, 0), (2, 1), (3, 0)] m=4 k=1  critical {-1: 1}, predicted 1 x S^-1
+OK    tree [(1, 0), (2, 0), (3, 1)] m=3 k=4  critical {5: 8}, predicted 8 x S^5
+OK    tree [(1, 0), (2, 1), (3, 2), (4, 1)] m=4 k=3  critical {3: 54}, predicted 54 x S^3
+OK    tree [(1, 0), (2, 1), (3, 0), (4, 1)] m=4 k=3  critical {3: 54}, predicted 54 x S^3
+== Propositions 5.2 and 5.3: seam edge and identified ends ==
+OK    Pi_4(0,0) m=3 k=2  critical {1: 7}, predicted 7
+OK    Pi_4(0,1) m=3 k=2  critical {1: 7}, predicted 7
+OK    Pi_6(0,0) m=3 k=3  critical {3: 51}, predicted 51
+OK    Pi_6(0,1) m=3 k=3  critical {3: 51}, predicted 51
+OK    Pi_7(0,0) m=3 k=3  critical {3: 73}, predicted 73
+OK    Lambda_7(0,0) m=3 k=3  critical {3: 73}, predicted 73
+OK    Pi_7(0,1) m=3 k=3  critical {3: 73}, predicted 73
+OK    Lambda_7(0,1) m=3 k=3  critical {3: 73}, predicted 73
+OK    Pi_8(0,0) m=3 k=3  critical {3: 99}, predicted 99
+OK    Lambda_8(0,0) m=3 k=3  critical {3: 99}, predicted 99
+OK    Pi_8(0,1) m=3 k=3  critical {3: 99}, predicted 99
+OK    Lambda_8(0,1) m=3 k=3  critical {3: 99}, predicted 99
+OK    Pi_7(0,0) m=4 k=3  critical {3: 154}, predicted 154
+OK    Lambda_7(0,0) m=4 k=3  critical {3: 154}, predicted 154
+OK    Pi_7(0,1) m=4 k=3  critical {3: 154}, predicted 154
+OK    Lambda_7(0,1) m=4 k=3  critical {3: 154}, predicted 154
+OK    Pi_8(0,0) m=3 k=4  critical {5: 379}, predicted 379
+OK    Pi_8(0,1) m=3 k=4  critical {5: 379}, predicted 379
+== Lemma 5.1: condition (*) for the seam edge ==
+OK    (*) on P_6 x K_3, k=3  16 sets tested, 0 violations
+OK    (*) on P_7 x K_3, k=3  16 sets tested, 0 violations
+OK    (*) on P_8 x K_3, k=4  824 sets tested, 0 violations
+== Lemma 6.1: pairwise pieces B_cd = E_cd u E_dc, E_cd n E_dc = Y ==
+OK    n=6 m=3 k=3  |B_cd|=50
+OK    n=7 m=3 k=3  |B_cd|=60
+OK    n=7 m=4 k=3  |B_cd|=113
+OK    n=8 m=3 k=4  |B_cd|=1912
+== Theorem 1.2: cycles of cliques, n >= 2k (untwisted and twisted) ==
+OK    C_4 x K_3 twist=None k=2  critical {1: 9}, predicted 9
+OK    C_6 x K_3 twist=None k=2  critical {1: 13}, predicted 13
+OK    C_6 x K_3 twist=None k=3  critical {3: 73}, predicted 73
+OK    C_7 x K_3 twist=None k=3  critical {3: 99}, predicted 99
+OK    C_8 x K_3 twist=None k=3  critical {3: 129}, predicted 129
+OK    C_9 x K_3 twist=None k=3  critical {3: 163}, predicted 163
+OK    C_6 x K_4 twist=None k=3  critical {3: 154}, predicted 154
+OK    C_7 x K_4 twist=None k=3  critical {3: 211}, predicted 211
+OK    C_8 x K_5 twist=None k=3  critical {3: 481}, predicted 481
+OK    C_8 x K_3 twist=None k=4  critical {5: 577}, predicted 577
+OK    C_6 x K_3 twist=(1, 2, 0) k=3  critical {3: 73}, predicted 73
+OK    C_7 x K_3 twist=(1, 0, 2) k=3  critical {3: 99}, predicted 99
+OK    C_6 x K_4 twist=(1, 0, 3, 2) k=3  critical {3: 154}, predicted 154
+OK    C_8 x K_3 twist=(1, 2, 0) k=4  critical {5: 577}, predicted 577
+OK    C_6 x K_2 twist=None k=3  critical {3: 22}, predicted 22
+OK    C_6 x K_2 twist=(1, 0) k=3  critical {3: 22}, predicted 22
+== Cross-check: total cut complexes computed directly (GF(2) Betti numbers) ==
+OK    Tot_2(C_5 x K_2)  Betti {6: 6}, predicted 6 in degree 6
+OK    Tot_3(C_6 x K_2)  Betti {6: 22}, predicted 22 in degree 6
+OK    Tot_2(C_4 x K_3)  Betti {8: 9}, predicted 9 in degree 8
+OK    Tot_3(P_4 x K_3)  Betti {6: 12}, predicted 12 in degree 6
+OK    Tot_3(P_5 x K_2)  Betti {4: 6}, predicted 6 in degree 4
+== Computed values below the range n >= 2k (untwisted cycles; data only) ==
+      C_4 x K_3, k=3: critical cells {3: 30}; sum_(i<k) C(n,i)(m-1)^i = 33
+      C_5 x K_3, k=3: critical cells {3: 48}; sum_(i<k) C(n,i)(m-1)^i = 51
+      C_4 x K_4, k=3: critical cells {3: 63}; sum_(i<k) C(n,i)(m-1)^i = 67
+      C_5 x K_4, k=3: critical cells {3: 102}; sum_(i<k) C(n,i)(m-1)^i = 106
+      C_5 x K_5, k=3: critical cells {3: 176}; sum_(i<k) C(n,i)(m-1)^i = 181
+      C_6 x K_3, k=4: critical cells {5: 230}; sum_(i<k) C(n,i)(m-1)^i = 233
+      C_7 x K_3, k=4: critical cells {5: 376}; sum_(i<k) C(n,i)(m-1)^i = 379
+ALL CHECKS PASSED

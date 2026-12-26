@@ -1,0 +1,16 @@
+tiefree 4 4 max|Im| over convex combos: 3.463423986274077e-08
+tiefree 4 6 max|Im| over convex combos: 0
+tiefree 5 5 max|Im| over convex combos: 0
+Pet n 10 D 3 interlace True maxroot Abar 2.6632 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 2.5243
+Q3 n 8 D 3 interlace True maxroot Abar 2.7368 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 1.7321
+K4 n 4 D 3 interlace True maxroot Abar 2.4142 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 2.4142
+K33 n 6 D 3 interlace True maxroot Abar 2.7221 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 2.0000
+rr3_0 n 10 D 3 interlace True maxroot Abar 2.6462 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 2.3227
+rr3_1 n 10 D 3 interlace True maxroot Abar 2.6079 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 2.3785
+rr3_2 n 10 D 3 interlace True maxroot Abar 2.6786 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 2.3368
+rr3_3 n 10 D 3 interlace True maxroot Abar 2.6939 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 2.3628
+rr3_4 n 10 D 3 interlace True maxroot Abar 2.7007 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 2.3028
+rr3_5 n 10 D 3 interlace True maxroot Abar 2.7007 2sqrt(D-1) 2.8284 best lam_max (3000 samples) 2.3028
+rr4_0 n 8 D 4 interlace True maxroot Abar 3.2390 2sqrt(D-1) 3.4641 best lam_max (3000 samples) 2.6458
+rr4_1 n 8 D 4 interlace True maxroot Abar 3.2390 2sqrt(D-1) 3.4641 best lam_max (3000 samples) 2.6458
+rr4_2 n 8 D 4 interlace True maxroot Abar 3.2653 2sqrt(D-1) 3.4641 best lam_max (3000 samples) 2.6314

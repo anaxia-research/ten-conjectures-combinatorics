@@ -1,0 +1,21 @@
+== n=7
+read 1, girth>=7: 1, wvc: 1
+WVC n=7 m=7 girth=7 FCp`_
+== n=8
+read 2, girth>=7: 1, wvc: 0
+== n=9
+read 3, girth>=7: 1, wvc: 1
+WVC n=9 m=9 girth=9 H?bB@_W
+== n=10
+read 8, girth>=7: 2, wvc: 0
+== n=11
+read 18, girth>=7: 4, wvc: 0
+== n=12
+read 57, girth>=7: 8, wvc: 0
+== n=13
+read 172, girth>=7: 19, wvc: 0
+== n=14
+read 693, girth>=7: 48, wvc: 1
+WVC n=14 m=16 girth=7 M???C@?g@o?wT?Ag?
+== n=15
+read 3035, girth>=7: 137, wvc: 0

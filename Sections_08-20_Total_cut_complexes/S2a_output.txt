@@ -1,0 +1,22 @@
+A. signed count over all k<n, all twists (formula vs brute force)
+  ok
+B. Betti numbers of D_k(C_n^pi x K_m), k=n included
+  n=3 m=3 pi=(0, 1, 2): {2: {1: 4}, 3: {3: 1}} formula [4]
+  n=3 m=3 pi=(1, 2, 0): {2: {1: 7}, 3: {3: 1}} formula [7]
+  n=3 m=3 pi=(1, 0, 2): {2: {1: 6}, 3: {}} formula [6]
+  n=4 m=3 pi=(0, 1, 2): {2: {1: 9}, 3: {3: 30}, 4: {5: 3, 6: 1}} formula [9, 30]
+  n=4 m=3 pi=(1, 2, 0): {2: {1: 9}, 3: {3: 21}, 4: {6: 1}} formula [9, 21]
+  n=4 m=3 pi=(1, 0, 2): {2: {1: 9}, 3: {3: 24}, 4: {5: 2, 6: 1}} formula [9, 24]
+  n=3 m=4 pi=(0, 1, 2, 3): {2: {1: 6}, 3: {3: 3}} formula [6]
+  n=5 m=2 pi=(0, 1): {2: {1: 6}, 3: {3: 14}, 4: {5: 4}, 5: {}} formula [6, 14, 4]
+  n=5 m=2 pi=(1, 0): {2: {1: 6}, 3: {3: 16}, 4: {5: 16}, 5: {7: 1}} formula [6, 16, 16]
+  n=6 m=2 pi=(0, 1): {2: {1: 7}, 3: {3: 22}, 4: {5: 40}, 5: {7: 25}, 6: {9: 1}} formula [7, 22, 40, 25]
+  n=3 m=4 pi=(1, 0, 3, 2): {2: {1: 10}, 3: {3: 2, 4: 1}} formula [10]
+  n=3 m=4 pi=(1, 2, 3, 0): {2: {1: 10}, 3: {3: 2, 4: 1}} formula [10]
+C. Omega_N^k(S): homology only in degree 2k-3 for k<N, random S (faces = partial matchings)
+  N=2 m=3 k=[2] trials 6 each: violations for k<N: 0; degrees seen at k=N: [1, 2]
+  N=3 m=3 k=[2, 3] trials 8 each: violations for k<N: 0; degrees seen at k=N: [4]
+  N=3 m=2 k=[2] trials 4 each: violations for k<N: 0; degrees seen at k=N: []
+  N=4 m=2 k=[2, 3] trials 6 each: violations for k<N: 0; degrees seen at k=N: []
+  N=5 m=2 k=[3, 4] trials 4 each: violations for k<N: 0; degrees seen at k=N: []
+  N=4 m=3 k=[2, 3] trials 5 each: violations for k<N: 0; degrees seen at k=N: []

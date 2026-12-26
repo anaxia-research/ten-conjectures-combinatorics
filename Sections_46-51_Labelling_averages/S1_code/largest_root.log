@@ -1,0 +1,4 @@
+graphs 6 max (maxroot-2sqrt(D-1)) -0.09395877225715488 ('C]', 2, np.float64(1.9060412277428451))
+graphs 21 max (maxroot-2sqrt(D-1)) -0.09788696740969205 ('DUW', 2, np.float64(1.902113032590308))
+graphs 112 max (maxroot-2sqrt(D-1)) -0.057091709561520876 ('EEh_', 2, np.float64(1.9429082904384791))
+graphs 853 max (maxroot-2sqrt(D-1)) -0.05014417563635032 ('FCp`_', 2, np.float64(1.9498558243636497))

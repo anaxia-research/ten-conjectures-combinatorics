@@ -1,0 +1,39 @@
+== n=8
+read 2, girth>=8: 1, wvc: 0
+== n=9
+read 3, girth>=8: 1, wvc: 1
+WVC n=9 m=9 girth=9 H?bB@_W
+== n=10
+read 8, girth>=8: 1, wvc: 0
+== n=11
+read 18, girth>=8: 2, wvc: 0
+== n=12
+read 57, girth>=8: 3, wvc: 0
+== n=13
+read 172, girth>=8: 5, wvc: 0
+== n=14
+read 693, girth>=8: 12, wvc: 0
+== n=15
+read 3035, girth>=8: 25, wvc: 0
+== n=16
+read 15758, girth>=8: 65, wvc: 0
+== n=17 (four parts)
+read 23251, girth>=8: 46, wvc: 0
+read 34044, girth>=8: 63, wvc: 0
+read 15644, girth>=8: 18, wvc: 0
+read 17990, girth>=8: 30, wvc: 0
+== n=18 (four parts)
+read 155853, girth>=8: 114, wvc: 0
+read 142073, girth>=8: 97, wvc: 0
+read 126120, girth>=8: 158, wvc: 0
+read 165883, girth>=8: 101, wvc: 0
+== n=19 (four parts)
+read 1450289, girth>=8: 523, wvc: 0
+read 1041520, girth>=8: 194, wvc: 0
+read 822719, girth>=8: 266, wvc: 0
+read 896862, girth>=8: 504, wvc: 0
+== n=20 (four parts)
+read 7179897, girth>=8: 978, wvc: 0
+read 7660163, girth>=8: 1594, wvc: 0
+read 5322196, girth>=8: 384, wvc: 0
+read 12828095, girth>=8: 2185, wvc: 0

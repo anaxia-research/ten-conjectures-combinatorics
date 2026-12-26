@@ -1,0 +1,18 @@
+C4 coefficients (low->high): ['4/3', '0', '-4', '0', '1']
+   real roots with multiplicity: 4 degree: 4 ALL REAL
+K4,4 coefficients (low->high): ['64/35', '0', '-128/5', '0', '48', '0', '-16', '0', '1']
+   real roots with multiplicity: 8 degree: 8 ALL REAL
+Q3 coefficients (low->high): ['171/35', '0', '-484/15', '0', '38', '0', '-12', '0', '1']
+   real roots with multiplicity: 8 degree: 8 ALL REAL
+K3,3 coefficients (low->high): ['-8/5', '0', '12', '0', '-9', '0', '1']
+   real roots with multiplicity: 6 degree: 6 ALL REAL
+Petersen coefficients (low->high): ['-92/21', '0', '2024/21', '0', '-443/3', '0', '75', '0', '-15', '0', '1']
+   real roots with multiplicity: 10 degree: 10 ALL REAL
+K6 coefficients (low->high): ['-1', '0', '15', '0', '-15', '0', '1']
+   real roots with multiplicity: 6 degree: 6 ALL REAL
+grid3x3 coefficients (low->high): ['0', '3652/315', '0', '-232/5', '0', '124/3', '0', '-12', '0', '1']
+   real roots with multiplicity: 9 degree: 9 ALL REAL
+Q4 coefficients (low->high): ['1344472256/19348875', '0', '-574277888/405405', '0', '135418432/22275', '0', '-8872448/945', '0', '679456/105', '0', '-33152/15', '0', '384', '0', '-32', '0', '1']
+   real roots with multiplicity: 16 degree: 16 ALL REAL
+K5,5 coefficients (low->high): ['-128/63', '0', '320/7', '0', '-160', '0', '400/3', '0', '-25', '0', '1']
+   real roots with multiplicity: 10 degree: 10 ALL REAL
