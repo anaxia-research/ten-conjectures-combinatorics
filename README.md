@@ -21,6 +21,10 @@ The same files are published with the article as `Supplementary_Files.zip`. Each
 | 72–85 | Packing polynomials on sectors | formal proofs (Lean 4) |
 | 86–93 | Parity bias for partitions separated by parity | formal proofs (Lean 4) |
 
+## Proof of Fifty Conjectures
+
+The folder [Fifty_Conjectures](Fifty_Conjectures/README.md) holds the closure map of the sequel article, *Proof of Fifty Conjectures*, which is in preparation. It lists every conjecture proved so far, with its source and the main idea of the proof.
+
 ## Running the checks
 
 - Python programs need Python 3.10 or later.
