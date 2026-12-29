@@ -6,7 +6,7 @@ This folder belongs to the article in preparation
 
 The table lists the conjectures proved so far, in the order in which they were proved. Each row names the source by its arXiv number and the label it uses for the conjecture, states the result, and names the main idea of the proof. Before a conjecture was entered here, the literature and the public proof collections were searched, and no earlier proof was found. The Ten Conjectures of the first article are not repeated here. The full proofs will appear in the article, and the programs that support them will be added to this folder with it.
 
-Proved so far: **27**.
+Proved so far: **28**.
 
 | No. | Source (arXiv) | Result | Main idea |
 |---|---|---|---|
@@ -37,3 +37,4 @@ Proved so far: **27**.
 | 25 | 2610.17988, conjecture "dilate" | For order-two symmetries, an effective equivariant H*-series stays effective under every dilation. | A Veronese identity for odd dilations. |
 | 26 | 2606.26776, first conjectural family | Half twists on two overlapping intervals satisfy the dihedral relations of length N in all three cases. | Garside's fundamental element, the Garside root δ and block cabling. |
 | 27 | 2606.26776, second conjectural family | T_i T_n and the half twist on n strands give a homomorphism from the dihedral Artin monoid of type I_2(12/d). | Explicit cube identities for the products and invariance under the half twist. |
+| 28 | 2606.26776, type D families | Both families of standard homomorphisms from the dihedral Artin monoids I_2(n+1) (n odd) and I_2(2n) (n even) into the Artin monoid of type D_{n+1}, for both starting points k = 1, 3. | Pair cabling of the type B Artin monoid, a lemma on internal twists, and for even n a change of frame by a two-letter braid. |
