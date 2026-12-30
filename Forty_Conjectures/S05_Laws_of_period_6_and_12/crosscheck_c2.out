@@ -1,0 +1,14 @@
+period 2 trace degree 6 q degrees [0, 2, 6, 8, 12]
+c2 k 0 n 0 deg 0 B(Q,Q) mod 8 6 B(Q,yQ) mod 8 7
+c2 k 0 n 1 deg 2 B(Q,Q) mod 8 4 B(Q,yQ) mod 8 6
+c2 k 1 n 0 deg 6 B(Q,Q) mod 8 2 B(Q,yQ) mod 8 7
+c2 k 1 n 1 deg 8 B(Q,Q) mod 8 4 B(Q,yQ) mod 8 2
+c2 k 2 n 0 deg 12 B(Q,Q) mod 8 6 B(Q,yQ) mod 8 3
+c2 k 2 n 1 deg 14 B(Q,Q) mod 8 4 B(Q,yQ) mod 8 6
+c2 k 3 n 0 deg 18 B(Q,Q) mod 8 2 B(Q,yQ) mod 8 7
+c2 k 3 n 1 deg 20 B(Q,Q) mod 8 4 B(Q,yQ) mod 8 6
+c2 k 4 n 0 deg 24 B(Q,Q) mod 8 6 B(Q,yQ) mod 8 7
+c2 k 4 n 1 deg 26 B(Q,Q) mod 8 4 B(Q,yQ) mod 8 6
+c2 k 5 n 0 deg 30 B(Q,Q) mod 8 2 B(Q,yQ) mod 8 3
+c2 k 5 n 1 deg 32 B(Q,Q) mod 8 4 B(Q,yQ) mod 8 6
+c2 cross-check ok True
