@@ -6,7 +6,7 @@ This folder belongs to the article in preparation
 
 The table lists the conjectures proved so far, in the order in which they were proved. Each row names the source by its arXiv number and the label it uses for the conjecture, states the result, and names the main idea of the proof. Before a conjecture was entered here, the literature and the public proof collections were searched, and no earlier proof was found. The Ten Conjectures of the first article are not repeated here. The full proofs will appear in the article, and the programs that support them will be added to this folder with it.
 
-Proved so far: **32**.
+Proved so far: **34**.
 
 | No. | Source (arXiv) | Result | Main idea |
 |---|---|---|---|
@@ -42,3 +42,5 @@ Proved so far: **32**.
 | 30 | 2612.42464, conjecture M1 | For b = 5 and ρ ≡ 1 ± 3x + x² (mod 11), no Hankel determinant of G or of (G − 1)/x is divisible by 11, and both Jacobi continued fractions are 5-automatic. | Finite two-level certificates with five states. |
 | 31 | 2612.42464, conjecture M2 | The slope-one laws ν₃(H_n(G)) = n − 1 for ρ ≡ 1 − 4x + x² + 2x³ − 8x⁴ (mod 9) and ν₇(H_n(G)) = n − 1 for ρ ≡ 1 + x − 6x² + 8x³ − 6x⁴ (mod 49). | A lift lemma reduces each law to the non-vanishing of an auxiliary Hankel sequence modulo p, closed by certificates with 5 and 110 states. |
 | 32 | 2612.42464, conjecture G2 | For b = 3 and ρ ≡ 1 + cx (mod 7), c ∈ {2, 3, 4, 5}, no Hankel determinant of G or of (G − 1)/x is divisible by 7, and the Jacobi continued fractions are 3-automatic. | Finite two-level certificates with five states. |
+| 33 | 2612.42464, conjecture E1 | For b = 2, f = xG and ρ ≡ 1 − x + 4x² − 2x⁴ − 2x⁵ (mod 8), ν₂(H_n) = n − 2 + E(n) for n ≥ 2, where E(n) = 0, 1, 0, 0, 1, 2, 1, 0 according as n ≡ 0, …, 7 (mod 8). | A graft removes the factor 2^(n−2); the reduced series has a purely periodic continued fraction over F₂, and the values at every gap follow from a lift of the quadratic equation and exact residue computations. |
+| 34 | 2612.42464, conjecture G1 | For b = 3 and ρ ≡ 1 − 2x² + 2x³ + 2x⁵ (mod 9), ν₃(H_n(G)) = [n ≡ 4, 6 (mod 9)] + 2[n ≡ 5 (mod 9)] for every n ≥ 1. | The continued fraction over F₃ is periodic with one gap of length four per period; a bordered-determinant lemma modulo 27 decides the middle of each gap, and a finite automaton modulo 9 shows that the required values never vanish. |
