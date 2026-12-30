@@ -1,0 +1,8 @@
+A3 [1, 8, 2, 0, -1] None
+A3 [1, 0, 2, 0, -1] (10, 9, 8)
+A3 [1, 8, 2, 0, 7] None
+C2 [1, -2, -1] None
+C2 [1, 6, -1] None
+C2 [1, -2, 7] None
+period 2 trace degree 6 q degrees [0, 2, 6, 8, 12]
+o rho [1, 0, 2, 0, 15] orbit size 5128 bad 2564

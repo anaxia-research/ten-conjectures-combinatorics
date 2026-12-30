@@ -1,0 +1,6 @@
+period 2 trace degree 6 q degrees [0, 2, 6, 8, 12]
+c2 rho [1, 14, 15] orbit size 5128 bad 0
+period 4 trace degree 6 q degrees [0, 1, 2, 3, 6, 7, 8, 9, 12]
+e rho [1, 8, 2, 0, 15] orbit size 5128 bad 0
+period 2 trace degree 6 q degrees [0, 2, 6, 8, 12]
+o rho [1, 8, 2, 0, 15] orbit size 5128 bad 0
