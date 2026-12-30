@@ -2,7 +2,7 @@
 
 This folder belongs to the article
 
-> D. Bhattacharjee, *Proof of Forty Conjectures on Hankel Determinants, Representations, Complexes and Graphs* (2026), the sequel to *Proof of Ten Conjectures in Algebraic and Extremal Combinatorics*, alphaXiv (2026), DOI [10.83249/hqgw-aa71](https://doi.org/10.83249/hqgw-aa71).
+> D. Bhattacharjee, *Proof of Forty Conjectures on Hankel Determinants, Representations, Complexes and Graphs*, alphaXiv (2026), DOI: [10.83249/z1fe-6a45](https://doi.org/10.83249/z1fe-6a45) ([alphaXiv page](https://www.alphaxiv.org/abs/2612.forty-conjectures-hankel-representations-complexes-graphs)); the sequel to *Proof of Ten Conjectures in Algebraic and Extremal Combinatorics*, alphaXiv (2026), DOI [10.83249/hqgw-aa71](https://doi.org/10.83249/hqgw-aa71).
 
 The table lists the forty conjectures in the order of the article, in four parts of ten. Each row gives the section with the full proof, names the source by its arXiv number and the label it uses for the conjecture, states the result, and names the main idea of the proof. Before a conjecture was entered here, the literature and the public proof collections were searched, and no earlier proof was found. The Ten Conjectures of the first article are not repeated here.
 

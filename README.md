@@ -23,7 +23,7 @@ The same files are published with the article as `Supplementary_Files.zip`. Each
 
 ## Proof of Forty Conjectures
 
-The folder [Forty_Conjectures](Forty_Conjectures/README.md) belongs to the sequel article, *Proof of Forty Conjectures on Hankel Determinants, Representations, Complexes and Graphs*. It holds the closure map, which lists every conjecture with its source and the main idea of the proof, and the programs, certificates and output logs, one folder for each section that uses a computation.
+The folder [Forty_Conjectures](Forty_Conjectures/README.md) belongs to the sequel article, *Proof of Forty Conjectures on Hankel Determinants, Representations, Complexes and Graphs*, alphaXiv (2026), DOI: [10.83249/z1fe-6a45](https://doi.org/10.83249/z1fe-6a45) ([alphaXiv page](https://www.alphaxiv.org/abs/2612.forty-conjectures-hankel-representations-complexes-graphs)). It holds the closure map, which lists every conjecture with its source and the main idea of the proof, and the programs, certificates and output logs, one folder for each section that uses a computation.
 
 ## Running the checks
 
