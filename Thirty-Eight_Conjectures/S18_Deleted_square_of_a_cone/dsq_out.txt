@@ -1,0 +1,24 @@
+K4           Gamma^2     cells=    42 chi=   -6 betti(Q)=[1, 7, 0] torsion-free(p<=7)=True
+K4           (CGamma)^2  cells=   146 chi=    2 betti(Q)=[1, 0, 1, 0] torsion-free(p<=7)=True
+K5           Gamma^2     cells=   110 chi=  -10 betti(Q)=[1, 12, 1] torsion-free(p<=7)=True
+K5           (CGamma)^2  cells=   360 chi=    0 betti(Q)=[1, 0, 0, 1] torsion-free(p<=7)=True
+K6           Gamma^2     cells=   240 chi=    0 betti(Q)=[1, 20, 19] torsion-free(p<=7)=True
+K6           (CGamma)^2  cells=   762 chi=  -18 betti(Q)=[1, 0, 0, 19] torsion-free(p<=7)=True
+K33          Gamma^2     cells=   138 chi=   -6 betti(Q)=[1, 8, 1] torsion-free(p<=7)=True
+K33          (CGamma)^2  cells=   444 chi=    0 betti(Q)=[1, 0, 0, 1] torsion-free(p<=7)=True
+K23          Gamma^2     cells=    68 chi=   -4 betti(Q)=[1, 5, 0] torsion-free(p<=7)=True
+K23          (CGamma)^2  cells=   226 chi=    2 betti(Q)=[1, 0, 1, 0] torsion-free(p<=7)=True
+Petersen     Gamma^2     cells=   480 chi=    0 betti(Q)=[1, 12, 11] torsion-free(p<=7)=True
+Petersen     (CGamma)^2  cells=  1490 chi=  -10 betti(Q)=[1, 0, 0, 11] torsion-free(p<=7)=True
+theta(sub)   Gamma^2     cells=   276 chi=   -4 betti(Q)=[1, 5, 0] torsion-free(p<=7)=True
+theta(sub)   (CGamma)^2  cells=   866 chi=    2 betti(Q)=[1, 0, 1, 0] torsion-free(p<=7)=True
+tripod       Gamma^2     cells=    24 chi=    0 betti(Q)=[1, 1] torsion-free(p<=7)=True
+tripod       (CGamma)^2  cells=    86 chi=    2 betti(Q)=[1, 0, 1] torsion-free(p<=7)=True
+K4(sub)      Gamma^2     cells=   378 chi=   -6 betti(Q)=[1, 7, 0] torsion-free(p<=7)=True
+K4(sub)      (CGamma)^2  cells=  1178 chi=    2 betti(Q)=[1, 0, 1, 0] torsion-free(p<=7)=True
+point        Gamma^2     empty
+point        (CGamma)^2  cells=     2 chi=    2 betti(Q)=[2] torsion-free(p<=7)=True
+arc          Gamma^2     cells=     2 chi=    2 betti(Q)=[2] torsion-free(p<=7)=True
+arc          (CGamma)^2  cells=    12 chi=    0 betti(Q)=[1, 1] torsion-free(p<=7)=True
+circle       Gamma^2     cells=    12 chi=    0 betti(Q)=[1, 1] torsion-free(p<=7)=True
+circle       (CGamma)^2  cells=    48 chi=    0 betti(Q)=[1, 1, 0] torsion-free(p<=7)=True
