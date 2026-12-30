@@ -1,0 +1,3 @@
+n,p,l 3 2 3 cosets 1344
+ trial 0 dim End(I(chi)) = 2  dim End(regular part) = 1.0
+ trial 1 dim End(I(chi)) = 2  dim End(regular part) = 1.0

@@ -21,9 +21,9 @@ The same files are published with the article as `Supplementary_Files.zip`. Each
 | 72–85 | Packing polynomials on sectors | formal proofs (Lean 4) |
 | 86–93 | Parity bias for partitions separated by parity | formal proofs (Lean 4) |
 
-## Proof of Forty Conjectures
+## Proof of Thirty-Eight Conjectures
 
-The folder [Forty_Conjectures](Forty_Conjectures/README.md) holds the closure map of the sequel article, *Proof of Forty Conjectures*, which is in preparation. It lists every conjecture proved so far, with its source and the main idea of the proof.
+The folder [Thirty-Eight_Conjectures](Thirty-Eight_Conjectures/README.md) belongs to the sequel article, *Proof of Thirty-Eight Conjectures on Hankel Determinants, Representations, Complexes and Graphs*. It holds the closure map, which lists every conjecture with its source and the main idea of the proof, and the programs, certificates and output logs, one folder for each section that uses a computation.
 
 ## Running the checks
 

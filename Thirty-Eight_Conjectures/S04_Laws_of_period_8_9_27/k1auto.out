@@ -1,0 +1,19 @@
+triple(zeta_2) == triple(zeta_10) up to scalar: True
+reduced (|conjugate of zeta_2|<1): degC-degA-deg a_2 = -2
+a_{i+8}=a_i for 2<=i<=290 (data): True
+s_j [0, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31, 32, 33]
+p_8(0), p_16(0) = 0 0
+deg tau 9 det [1]
+q_{8+8k}=al_k q_16+be_k q_8 (k<8): True
+Dmax 72 window -5 38
+automaton validated k<30: True
+phi,psi on k=0..26: [(6, 3), (3, 6), (0, 6), (6, 3), (3, 6), (0, 3), (6, 3), (3, 6), (0, 6), (6, 3), (3, 6), (0, 6), (6, 3), (3, 6), (0, 3), (6, 3), (3, 6), (0, 3), (6, 3), (3, 6), (0, 6), (6, 3), (3, 6), (0, 3), (6, 3), (3, 6), (0, 6)]
+orbit so far 20000
+orbit so far 40000
+orbit so far 60000
+orbit so far 80000
+orbit so far 100000
+orbit so far 120000
+orbit so far 140000
+orbit so far 160000
+orbit size 174971 bad 0 []
