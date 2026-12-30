@@ -1,12 +1,12 @@
-# Proof of Fifty Conjectures: closure map
+# Proof of Forty Conjectures: closure map
 
 This folder belongs to the article in preparation
 
-> D. Bhattacharjee, *Proof of Fifty Conjectures*, the sequel to *Proof of Ten Conjectures in Algebraic and Extremal Combinatorics*, alphaXiv (2026), DOI [10.83249/hqgw-aa71](https://doi.org/10.83249/hqgw-aa71).
+> D. Bhattacharjee, *Proof of Forty Conjectures*, the sequel to *Proof of Ten Conjectures in Algebraic and Extremal Combinatorics*, alphaXiv (2026), DOI [10.83249/hqgw-aa71](https://doi.org/10.83249/hqgw-aa71).
 
 The table lists the conjectures proved so far, in the order in which they were proved. Each row names the source by its arXiv number and the label it uses for the conjecture, states the result, and names the main idea of the proof. Before a conjecture was entered here, the literature and the public proof collections were searched, and no earlier proof was found. The Ten Conjectures of the first article are not repeated here. The full proofs will appear in the article, and the programs that support them will be added to this folder with it.
 
-Proved so far: **28**.
+Proved so far: **32**.
 
 | No. | Source (arXiv) | Result | Main idea |
 |---|---|---|---|
@@ -38,3 +38,7 @@ Proved so far: **28**.
 | 26 | 2606.26776, first conjectural family | Half twists on two overlapping intervals satisfy the dihedral relations of length N in all three cases. | Garside's fundamental element, the Garside root δ and block cabling. |
 | 27 | 2606.26776, second conjectural family | T_i T_n and the half twist on n strands give a homomorphism from the dihedral Artin monoid of type I_2(12/d). | Explicit cube identities for the products and invariance under the half twist. |
 | 28 | 2606.26776, type D families | Both families of standard homomorphisms from the dihedral Artin monoids I_2(n+1) (n odd) and I_2(2n) (n even) into the Artin monoid of type D_{n+1}, for both starting points k = 1, 3. | Pair cabling of the type B Artin monoid, a lemma on internal twists, and for even n a change of frame by a two-letter braid. |
+| 29 | 2612.42464, conjecture M3 | For b = 5 and ρ ≡ 1 + x − x³ + x⁴ or 1 − x + x³ + x⁴ (mod 3), no Hankel determinant of the Mahler product G is divisible by 3; in fact H_n(G) ≡ (−1)^{n−1} (mod 3). | The Jacobi continued fraction of G modulo 3 is self-similar; a finite two-level certificate with three states closes it. |
+| 30 | 2612.42464, conjecture M1 | For b = 5 and ρ ≡ 1 ± 3x + x² (mod 11), no Hankel determinant of G or of (G − 1)/x is divisible by 11, and both Jacobi continued fractions are 5-automatic. | Finite two-level certificates with five states. |
+| 31 | 2612.42464, conjecture M2 | The slope-one laws ν₃(H_n(G)) = n − 1 for ρ ≡ 1 − 4x + x² + 2x³ − 8x⁴ (mod 9) and ν₇(H_n(G)) = n − 1 for ρ ≡ 1 + x − 6x² + 8x³ − 6x⁴ (mod 49). | A lift lemma reduces each law to the non-vanishing of an auxiliary Hankel sequence modulo p, closed by certificates with 5 and 110 states. |
+| 32 | 2612.42464, conjecture G2 | For b = 3 and ρ ≡ 1 + cx (mod 7), c ∈ {2, 3, 4, 5}, no Hankel determinant of G or of (G − 1)/x is divisible by 7, and the Jacobi continued fractions are 3-automatic. | Finite two-level certificates with five states. |
