@@ -46,7 +46,7 @@ int main(int argc,char**argv){
   K=atoi(argv[2]);int lo=atoi(argv[3]),hi=atoi(argv[4]);double dmin=atof(argv[5]);
   int a[MAXK];for(int i=0;i<K;i++)a[i]=lo;long n=0,uns=0,best=-1,nbest=0;char arg[4096]="";
   while(1){double d=0;for(int i=0;i<K;i++)d+=1.0/a[i];
-    if(d>=dmin){memcpy(A,a,sizeof(int)*K);long L=lifetime();release();n++;
+    if(d>=dmin-1e-12){memcpy(A,a,sizeof(int)*K);long L=lifetime();release();n++;
       if(L>=0){uns++;if(L>best){best=L;arg[0]=0;nbest=0;}
         if(L==best&&++nbest<=5){char b[64];strcat(arg," (");for(int i=0;i<K;i++){sprintf(b,i?",%d":"%d",a[i]);strcat(arg,b);}strcat(arg,")");}}}
     int j=K-1;while(j>=0&&a[j]==hi)j--;if(j<0)break;a[j]++;for(int t=j+1;t<K;t++)a[t]=a[j];}
