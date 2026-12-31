@@ -1,0 +1,23 @@
+instance 3 4 4 5
+lifetime 12, reachable states 41, longest covers 8
+certificate check: 0 violations
+
+instance 2 3 5 9
+lifetime 15, reachable states 55, longest covers 1
+certificate check: 0 violations
+
+instance 3 4 5 6 7
+lifetime 34, reachable states 222, longest covers 8
+certificate check: 0 violations
+
+instance 3 4 5 6 7 34
+lifetime -1, reachable states 166, longest covers 0
+
+instance 3 4 5 6 7 35
+lifetime 102, reachable states 3210, longest covers 3200
+certificate check: 0 violations
+
+instance 3 4 5 6 7 36
+lifetime 68, reachable states 3212, longest covers 320
+certificate check: 0 violations
+
