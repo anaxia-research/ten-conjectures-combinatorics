@@ -1,0 +1,4 @@
+318: graphs satisfying the hypothesis, n<=9: 93; minimal TDS of size other than 2: 0
+397c/392d: connected graphs 3<=n<=8: 12111; violations 397c 0, 392d 0, stronger form of Thm 8.5 0
+Lemma 8.4: graphs on at most 6 vertices with all admissible f: 76719 cases, failures 0
+436c: connected graphs 4<=n<=8: 12109, violations 0; residual class (k=1, D independent) n<=9: 192 graphs, violations 0

@@ -1,0 +1,1 @@
+k=4 periods 2..8 density>=0: instances 210, unschedulable 128, max finite lifetime 12, attained by 1 instance(s): (3,4,4,5)

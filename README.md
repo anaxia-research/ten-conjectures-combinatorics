@@ -25,6 +25,10 @@ The same files are published with the article as `Supplementary_Files.zip`. Each
 
 The folder [Forty_Conjectures](Forty_Conjectures/README.md) belongs to the sequel article, *Proof of Forty Conjectures on Hankel Determinants, Representations, Complexes and Graphs*, alphaXiv (2026), DOI: [10.83249/z1fe-6a45](https://doi.org/10.83249/z1fe-6a45) ([alphaXiv page](https://www.alphaxiv.org/abs/2612.forty-conjectures-hankel-representations-complexes-graphs)). It holds the closure map, which lists every conjecture with its source and the main idea of the proof, and the programs, certificates and output logs, one folder for each section that uses a computation.
 
+## Proof of Ten Conjectures II
+
+The folder [Ten_Conjectures_II](Ten_Conjectures_II/README.md) belongs to the second part of the first article, *Proof of Ten Conjectures in Algebraic and Extremal Combinatorics II* (2026): pinwheel covering and its critical horizons for four, five and six agents, completely independent spanning trees of dual-cubes, zeros of Hankel determinants of the weighted binary sum of digits, and four Graffiti.pc conjectures on domination. It holds the closure map and the programs, certificates and output logs.
+
 ## Running the checks
 
 - Python programs need Python 3.10 or later.

@@ -1,0 +1,4 @@
+3 h = -t**3 + 2*t**2 + 2*t - x    gtilde = (-2*t + x)*(t - 2)
+   at t=2zeta, x=4 zeta^(j+2):  h = -4*zeta*(z + 2*zeta**2 - 2*zeta - 1)    gtilde = 8*zeta*(z - 1)*(zeta - 1)
+4 h = (-2*t + x)*(t**2*x - 4*t**2 - 4*t + 2*x)    gtilde = (-2*t + x)**2*(x - 4)
+   at t=2zeta, x=4 zeta^(j+2):  h = 32*zeta**2*(z - 1)*(2*z*zeta**2 + z - 2*zeta - 1)    gtilde = 64*zeta**2*(z - 1)**2*(z*zeta - 1)
